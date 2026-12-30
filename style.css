@@ -1,0 +1,58 @@
+.body {
+    background-color: #e8f1e9;
+}
+
+.container {
+    width: 800px;
+    height: 400px;
+    padding: 20px;
+    border: 3px solid #000000; 
+}
+
+
+
+.parent{
+
+    
+}
+
+.card {
+    position: absolute;
+    width: 190px;
+    height: 300px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+}
+
+.red {
+    top: 50px;
+    left: 50px;
+    bottom: 100px;
+    margin: 20px;
+    border: 8px solid #e0443e;
+    background-image: url(div1.jpg);
+    background-size: cover;
+}
+
+.yellow {
+    top: 70px;
+    left: 300px;
+    right: 0px;
+    border: 8px solid #e5ad35;
+    background-image: url(div1.jpg);
+    background-size: cover;
+}
+
+.blue {
+
+    top: 70px;
+    left: 530px;
+    bottom: 100px;
+    border: 8px solid #56badb;
+    background-image: url(div1.jpg);
+    background-size: cover;
+}
